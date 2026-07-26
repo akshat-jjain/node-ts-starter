@@ -145,29 +145,7 @@ on every push and pull request.
 
 ## 🤝 Contributing
 
-Contributions are welcome!
-
-1. Fork the repository.
-
-2. Create a new branch.
-
-    ```bash
-    git checkout -b feature/your-feature
-    ```
-
-3. Commit your changes.
-
-    ```bash
-    git commit -m "Add your feature"
-    ```
-
-4. Push your branch.
-
-    ```bash
-    git push origin feature/your-feature
-    ```
-
-5. Open a Pull Request.
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
