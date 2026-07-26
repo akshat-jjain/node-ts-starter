@@ -42,6 +42,8 @@ A minimal and opinionated starter template for building Node.js applications wit
 - 🔍 TypeScript type checking
 - ⚙️ Environment variable configuration
 - 📦 Minimal project structure
+- 🐶 Husky Git hooks (Auto installed after npm install)
+- 🚦 lint-staged for fast pre-commit checks
 
 ---
 
@@ -106,6 +108,8 @@ npm start
 
 ```text
 .
+├──.husky/
+│   └── pre-commit
 ├── src/
 │   ├── config/
 │   │   └── env.ts
