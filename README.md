@@ -108,6 +108,9 @@ npm start
 
 ```text
 .
+├──.github/
+│    └── workflows/
+│       └── ci.yml
 ├──.husky/
 │   └── pre-commit
 ├── src/
@@ -125,6 +128,18 @@ npm start
 ├── README.md
 └── tsconfig.json
 ```
+
+---
+
+## Continuous Integration
+
+This template includes a GitHub Actions workflow that runs:
+
+- Type checking
+- ESLint
+- Build
+
+on every push and pull request.
 
 ---
 
